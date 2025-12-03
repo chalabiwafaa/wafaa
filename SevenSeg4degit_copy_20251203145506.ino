@@ -75,18 +75,7 @@ void afficherChiffre(int digitPin, int chiffre, bool allumerDP = false) {
 }
 
 
-void afficherNombre(int nombre, int dpDigit = -1) { 
-  int d1 = nombre / 1000;
-  int d2 = (nombre / 100) % 10;
-  int d3 = (nombre / 10) % 10;
-  int d4 = nombre % 10;
-
-  afficherChiffre(dig1, d1, dpDigit == 1);
-  afficherChiffre(dig2, d2, dpDigit == 2);
-  afficherChiffre(dig3, d3, dpDigit == 3);
-  afficherChiffre(dig4, d4, dpDigit == 4);
-}
-
+vdhhdhd
 
 
 long lireHauteur() {
